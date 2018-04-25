@@ -1,4 +1,19 @@
-### *Note: QuorumChain was removed in Quorum 2.0. The information on this page only applies to Quorum v1.*
+<!-- TOC -->
+
+- [Overview](#overview)
+- [Voting Smart Contract](#voting-smart-contract)
+- [Maker Nodes](#maker-nodes)
+- [Voter Nodes](#voter-nodes)
+- [Observer Nodes](#observer-nodes)
+- [Block Creation](#block-creation)
+- [Block Voting](#block-voting)
+- [Consensus Process Flow](#consensus-process-flow)
+    - [A Note on Consensus on Private Transactions](#a-note-on-consensus-on-private-transactions)
+- [Quorum Block Structure](#quorum-block-structure)
+
+<!-- /TOC -->
+
+**Note: QuorumChain was removed in Quorum 2.0. The information on this page only applies to Quorum v1.**
 
 ---
 

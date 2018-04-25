@@ -1,3 +1,11 @@
+<!-- TOC -->
+
+- [Network Permissioning](#network-permissioning)
+- [Enclave Encryption Technique](#enclave-encryption-technique)
+- [Private Key Storage Algorithm](#private-key-storage-algorithm)
+
+<!-- /TOC -->
+
 ## Network Permissioning
 
 Network Permissioning is a feature that controls which nodes can connect to a given node and also to which nodes the given node can dial out to. Currently, it is managed at the individual node level by the `--permissioned` command line flag when starting the node.

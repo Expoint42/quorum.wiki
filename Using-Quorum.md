@@ -1,3 +1,19 @@
+<!-- TOC -->
+
+- [Running Quorum](#running-quorum)
+- [Developing Smart Contracts](#developing-smart-contracts)
+    - [Creating Public Transactions/Contracts](#creating-public-transactionscontracts)
+    - [Creating Private Transactions/Contracts](#creating-private-transactionscontracts)
+    - [Quorum Contract Design Considerations](#quorum-contract-design-considerations)
+- [Setting up a Permissioned Network](#setting-up-a-permissioned-network)
+    - [Steps to Enable Permissioning:](#steps-to-enable-permissioning)
+    - [Adding New Nodes:](#adding-new-nodes)
+    - [Removing existing nodes:](#removing-existing-nodes)
+- [Quorum API](#quorum-api)
+- [Using ZSL](#using-zsl)
+
+<!-- /TOC -->
+
 ## Running Quorum  
 Please see the [ReadMe](https://github.com/jpmorganchase/quorum/blob/master/docs/running.md) for instructions on how to initialize a Quorum network and start Quorum nodes with various roles (`Maker`,`Voter`, Observer).
 ##Developing Smart Contracts

@@ -1,3 +1,17 @@
+
+<!-- TOC -->
+
+- [<a name="1"></a>What is Quorum?](#a-name1awhat-is-quorum)
+    - [Background Reading](#background-reading)
+- [<a name="2"></a>Logical Architecture Diagram](#a-name2alogical-architecture-diagram)
+- [<a name="3"></a>Component Overview](#a-name3acomponent-overview)
+    - [Quorum Node](#quorum-node)
+    - [Constellation](#constellation)
+        - [Transaction Manager](#transaction-manager)
+        - [The Enclave](#the-enclave)
+
+<!-- /TOC -->
+
 ## <a name="1"></a>What is Quorum?
 Quorum is an Ethereum-based distributed ledger protocol that has been developed to provide the Financial Services Industry with a permissioned implementation of Ethereum that supports transaction and contract privacy.  
 
