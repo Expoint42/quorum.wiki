@@ -1,9 +1,9 @@
 - [[Home|Home]]
-- Getting To Know Quorum|Getting To Know Quorum
+- Getting To Know Quorum
   - [[Quorum Overview|Quorum Overview]]
   - [[Transaction Processing & Privacy|Transaction Processing]]
   - [[QuorumChain Consensus|QuorumChain Consensus]]
-  - [[Raft Consensus|https://github.com/jpmorganchase/quorum/blob/master/raft/doc.md]]
+  - [[Raft Consensus|Raft Consensus]]
   - [[Security & Network Permissioning|Security]]
 - [[Getting Set Up|Getting Set Up]]
 - [[Using Quorum|Using Quorum]]

@@ -19,13 +19,13 @@ We want the Quorum docs to be as useful as possible so get in touch if you have 
 
 ## Wiki Contents
 
-1. Getting To Know Quorum|Getting To Know Quorum
+1. Getting To Know Quorum
     - [[Quorum Overview|Quorum Overview]]
     - [[Transaction Processing & Privacy|Transaction Processing]]
     - [[QuorumChain Consensus|QuorumChain Consensus]]
-    - [[Raft Consensus|https://github.com/jpmorganchase/quorum/blob/master/raft/doc.md]]
+    - [[Raft Consensus|Raft Consensus]]
     - [[Security & Network Permissioning|Security]]
 2. [[Getting Set Up|Getting Set Up]]
-3. [[Using Quorum|Using Quorum]]  
+3. [[Using Quorum|Using Quorum]]
 4. [[FAQ|FAQ]]
 5. [[Product Roadmap|Product Roadmap]]
